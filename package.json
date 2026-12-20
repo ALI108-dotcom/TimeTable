@@ -1,0 +1,1 @@
+{"name":"time-table","version":"1.0.0","description":"Personal goal & productivity planner (frontend)","scripts":{"start":"node server.js"},"engines":{"node":">=18"},"license":"MIT"}
